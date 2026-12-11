@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:'DM Sans',sans-serif}body{background:#f9f4f4;color:#59474b}.page{min-height:100svh;position:relative;overflow:hidden;background:radial-gradient(ellipse at 18% 18%,#fff 0,transparent 38%),radial-gradient(ellipse at 85% 82%,#f1e9fa 0,transparent 38%),linear-gradient(135deg,#fff9f7,#f7eff4 52%,#f0eef9)}
+.page:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.26;background-image:radial-gradient(#c8b6c7 .7px,transparent .7px);background-size:18px 18px}
+.sound-toggle{position:absolute;z-index:20;right:22px;top:20px;border:1px solid #eadde3;background:#ffffffb8;color:#826c78;border-radius:30px;padding:9px 15px;font:500 12px 'DM Sans';cursor:pointer;backdrop-filter:blur(8px)}
+.intro,.celebration{position:relative;z-index:2;min-height:100svh;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:70px 20px 38px;text-align:center}
+.intro-card{position:relative;width:min(650px,94vw);padding:54px 28px 48px;border:1px solid #fff;background:#ffffffa6;border-radius:34px;box-shadow:0 22px 80px #a58b9c20;backdrop-filter:blur(14px)}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:10px;font-weight:700;color:#b58b9b;margin:0 0 24px}
+h1{font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(36px,6vw,64px);color:#624d58;margin:0}
+h1 em{font-weight:500;color:#c27d91}
+.intro-note{color:#9a818b;font-size:14px;margin:22px 0 25px}
+.open-button{border:0;border-radius:40px;padding:15px 34px;background:linear-gradient(110deg,#e7a9b9,#c4b1e7);color:white;font-weight:700;letter-spacing:.18em;font-size:12px;box-shadow:0 9px 24px #c59bbd55;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.open-button:hover{transform:translateY(-3px);box-shadow:0 13px 28px #c59bbd70}.open-button span{margin-left:10px;font-size:16px}
+.cake{height:105px;width:130px;margin:0 auto 26px;position:relative}.cake-body{position:absolute;bottom:5px;left:15px;width:100px;height:48px;border-radius:9px 9px 17px 17px;background:linear-gradient(#f5c9ce 0 20%,#e9aeb9 20%);box-shadow:inset 0 -5px #d994a4}.cake-top{position:absolute;bottom:47px;left:15px;width:100px;height:22px;border-radius:50%;background:#fff0e9;border:2px solid #edc7c9}.candle{position:absolute;z-index:2;bottom:66px;left:62px;width:7px;height:27px;border-radius:4px;background:repeating-linear-gradient(135deg,#c6b6e8 0 4px,#fff 4px 8px)}.cake span{position:absolute;z-index:3;top:0;left:60px;color:#e8ad7e;font-size:23px;animation:twinkle 1.5s infinite}
+.sparkle{position:absolute;color:#d7b2c7;font-size:35px;animation:twinkle 2s infinite}.s1{top:14%;left:16%}.s2{top:23%;right:17%;animation-delay:.6s}.s3{bottom:14%;right:22%;animation-delay:1s}.floating-note{position:absolute;color:#b99aa8;font-family:'Playfair Display';font-style:italic;font-size:15px}.note-left{left:9%;bottom:17%;transform:rotate(-9deg)}.note-right{right:9%;top:23%;transform:rotate(8deg)}
+.celebration{justify-content:flex-start;padding-top:78px}.top-eyebrow{margin-bottom:13px}.celebration h1{font-size:clamp(38px,6vw,62px)}.subtitle{font-family:'Playfair Display';font-style:italic;color:#a58a9a;margin:13px 0 0;font-size:17px}
+.scene{position:relative;width:100vw;height:min(59vh,600px);min-height:400px;margin:0 auto 0;align-self:stretch}
+.thread{position:absolute;inset:0;z-index:1;width:100%;height:100%;overflow:visible;pointer-events:none}
+.person{position:absolute;z-index:2;width:190px;display:flex;align-items:center;flex-direction:column;animation:float 4.5s ease-in-out infinite;pointer-events:none}
+.character{width:100%;height:auto;overflow:visible;filter:drop-shadow(0 12px 13px #9d849022)}
+.person-girl{left:1.2vw;bottom:0;transform:rotate(-4deg);animation-delay:-1.2s}.person-boy{right:1.2vw;top:0;animation-delay:-2.4s}
+.character-label{font-family:'Playfair Display';font-style:italic;color:#ad8e9d;font-size:13px;margin-top:-2px}
+.scene-heart{position:absolute;z-index:2;color:#d98b9c;animation:float 3s ease-in-out infinite;pointer-events:none}.heart-a{top:22%;left:46%;font-size:26px}.heart-b{top:48%;right:33%;font-size:17px;animation-delay:-1s}.heart-c{top:9%;left:26%;font-size:25px;animation-delay:-2s}
+.message-card{position:relative;margin:4px auto 0;padding:23px 34px 21px;width:min(600px,92vw);background:#ffffffad;border:1px solid #fff;border-radius:22px;box-shadow:0 12px 45px #b69eae20;backdrop-filter:blur(10px);color:#846d79;font-family:'Playfair Display';font-size:17px;line-height:1.55}
+.message-card p{margin:0}.message-card .love-line{color:#c27d91;font-style:italic;font-size:20px;margin-top:5px}.tiny-flower{display:block;color:#d5a5b3;font-size:20px;margin-bottom:5px}.footer-note{font-family:'Playfair Display';font-style:italic;color:#b79ba9;font-size:13px;margin:17px 0 0}
+.glow{position:absolute;width:320px;height:320px;border-radius:50%;filter:blur(70px);opacity:.24;pointer-events:none}.glow-one{background:#edc1ce;left:-110px;top:25%}.glow-two{background:#c9b9ed;right:-110px;top:12%}
+.ambient-dots{position:absolute;inset:0;pointer-events:none;z-index:1}.ambient-dots i{position:absolute;width:4px;height:4px;border-radius:50%;background:#d8b4c6;opacity:.55;animation:drift 6s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -13px}}@keyframes twinkle{0%,100%{opacity:.5;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}@keyframes drift{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(-22px);opacity:.8}}
+@media(max-width:600px){.intro-card{padding:46px 17px 38px}.note-left{left:4%;bottom:9%}.note-right{right:4%;top:13%}.celebration{padding-top:84px}.scene{height:54vh;min-height:370px;margin-top:12px}.person{width:clamp(118px,34vw,165px)}.person-girl{left:-1%;bottom:2%}.person-boy{right:-1%;top:1%}.thread,.thread-hearts{transform:scale(.98)}.character-label{font-size:11px}.message-card{font-size:15px;padding:18px 17px}.message-card .love-line{font-size:18px}.subtitle{font-size:15px}.heart-a{left:43%}.heart-b{right:28%}}
+
+/* The birthday wish is a small interactive moment below the message. */
+.wish-cake{position:relative;display:block;width:260px;height:172px;margin:22px auto 0;border:0;background:transparent;cursor:pointer;color:#a88798;transition:transform .2s ease}
+.wish-base{position:absolute;left:35px;bottom:32px;width:190px;height:64px;border-radius:14px 14px 26px 26px;background:linear-gradient(#f4cbd1 0 23%,#e8aab8 23%);box-shadow:inset 0 -8px #d895a5,0 10px 22px #b993a538}
+.wish-icing{position:absolute;left:35px;bottom:84px;width:190px;height:30px;border-radius:50%;background:#fff0e9;border:2.5px solid #edc7c9}
+.wish-candle{position:absolute;z-index:2;left:50%;margin-left:-5.5px;bottom:108px;width:11px;height:40px;border-radius:5px;background:repeating-linear-gradient(135deg,#c6b6e8 0 5px,#fff 5px 10px)}
+.wish-flame{position:absolute;z-index:3;left:0;right:0;bottom:146px;text-align:center;color:#e8a46e;font-size:28px;line-height:1;animation:twinkle 1s infinite}
+.wish-copy{position:absolute;left:0;right:0;bottom:0;font-family:'Playfair Display',serif;font-style:italic;font-size:14.5px;color:#b08c9c;white-space:nowrap}
+.wish-cake:hover{transform:translateY(-3px)}.wish-made .wish-flame{color:#c8b5ef}.wish-made .wish-candle{opacity:.5}
+.scroll-hint{position:fixed;z-index:20;left:50%;bottom:16px;transform:translateX(-50%);width:34px;height:34px;padding:0;border:1px solid #eadde3;border-radius:50%;background:#ffffffd9;color:#b58b9b;box-shadow:0 6px 18px #b69eae2e;backdrop-filter:blur(8px);display:grid;place-items:center;cursor:pointer;transition:opacity .25s ease,transform .25s ease,border-color .2s ease,color .2s ease}
+.scroll-hint:hover{border-color:#d9a4b3;color:#9f6f82;transform:translateX(-50%) translateY(-2px)}
+.scroll-hint:focus-visible{outline:2px solid #c27d91;outline-offset:2px}
+.scroll-hint.is-hidden{opacity:0;pointer-events:none;transform:translateX(-50%) translateY(8px)}
+.scroll-hint-arrow{width:17px;height:17px;animation:scroll-bob 1.7s ease-in-out infinite}
+@keyframes scroll-bob{0%,100%{transform:translateY(-1px)}50%{transform:translateY(3px)}}
+@media(max-width:600px){
+  .scene{width:100vw;height:50vh;min-height:360px;margin-top:12px}
+  .person-girl{left:0;bottom:0}.person-boy{right:0;top:0}
+  .person{width:clamp(112px,32vw,150px)}
+  .message-card{margin-top:0}
+  .wish-cake{margin-top:14px}
+}
+
+.thread-hearts{position:absolute;inset:0;z-index:3;pointer-events:none}
+.thread-heart{position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;padding:0;border:0;background:transparent;display:grid;place-items:center;cursor:pointer;pointer-events:auto;-webkit-tap-highlight-color:transparent}
+.thread-heart:focus-visible{outline:none}
+.thread-heart-pulse{position:absolute;width:32px;height:32px;border-radius:50%;border:1.5px solid rgba(217,111,124,.45);background:radial-gradient(circle,rgba(247,195,200,.28) 0%,transparent 72%);pointer-events:none;animation:heart-pulse 3.2s ease-out infinite}
+.thread-heart.is-visited .thread-heart-pulse,.thread-heart:hover .thread-heart-pulse,.thread-heart:focus-visible .thread-heart-pulse{animation:none;opacity:0}
+.thread-heart-badge{position:relative;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#ffffff 10%,#ffedf1 95%);border:1.5px solid #e6a9b7;box-shadow:0 4px 12px rgba(186,112,132,.25),0 1.5px 0 #dfb0bc;transition:transform .22s cubic-bezier(.22,1,.36,1),box-shadow .22s ease,border-color .22s ease,background .22s ease}
+.thread-heart.is-visited .thread-heart-badge{background:linear-gradient(145deg,#ffffff 10%,#f5effb 95%);border-color:#d6c3ec;box-shadow:0 3px 10px rgba(164,144,196,.22),0 1.5px 0 #d6c3ec}
+.thread-heart-icon{width:17px;height:16px;overflow:visible;transform:translateY(1px);transition:transform .22s cubic-bezier(.22,1,.36,1)}
+.thread-heart-icon path{fill:#db6979;transition:fill .22s ease}
+.thread-heart-glint{fill:#ffd9de}
+.thread-heart.is-visited .thread-heart-icon path{fill:#c986a1}
+.thread-heart:hover .thread-heart-badge,.thread-heart:focus-visible .thread-heart-badge{transform:translateY(-3px) scale(1.12);border-color:#d96f7c;background:linear-gradient(145deg,#ffffff 0%,#ffe3ea 100%);box-shadow:0 9px 18px rgba(217,111,124,.32),0 2px 0 #d98b9c}
+.thread-heart:focus-visible .thread-heart-badge{outline:2px solid #c27d91;outline-offset:3px}
+.thread-heart:hover .thread-heart-icon path,.thread-heart:focus-visible .thread-heart-icon path{fill:#ce5365}
+.thread-heart:active .thread-heart-badge{transform:translateY(1px) scale(.95);box-shadow:0 2px 6px rgba(186,112,132,.24)}
+.thread-heart-tip{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translate(-50%,4px);padding:3px 9px;border-radius:999px;background:#ffffffed;border:1px solid #ead0d7;box-shadow:0 4px 12px rgba(155,118,132,.16);color:#8c6a76;font-family:'Playfair Display',serif;font-style:italic;font-size:11px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .2s cubic-bezier(.22,1,.36,1)}
+.thread-heart:hover .thread-heart-tip,.thread-heart:focus-visible .thread-heart-tip{opacity:1;transform:translate(-50%,0)}
+@keyframes heart-pulse{0%{transform:scale(.92);opacity:.75}65%{transform:scale(1.65);opacity:0}100%{transform:scale(1.65);opacity:0}}
+@media(max-width:600px){.thread-heart{width:38px;height:38px}.thread-heart-badge,.thread-heart-pulse{width:28px;height:28px}.thread-heart-icon{width:15px;height:14px}}
+@media(hover:none){.thread-heart-tip{display:none}}
+.heart-note-backdrop{position:fixed;z-index:30;inset:0;display:grid;place-items:center;padding:20px;background:#59474b66;backdrop-filter:blur(5px)}
+.heart-note{position:relative;width:min(360px,92vw);aspect-ratio:8/7;display:grid;place-items:center;animation:heart-note-open .25s ease-out both}
+.heart-note-shape{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 14px 28px #38263255)}
+.heart-note-shape path{fill:#fff6f7;stroke:#e6adba;stroke-width:3}
+.heart-note-content{position:relative;z-index:1;width:68%;text-align:center;transform:translateY(3%)}
+.heart-note-kicker{margin:0 0 7px;color:#c27d91;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.heart-note-content h2{margin:0 0 8px;color:#624d58;font-family:'Playfair Display',serif;font-size:clamp(20px,6vw,25px);font-weight:500}
+.heart-note-content p:last-child{margin:0;color:#846d79;font-family:'Playfair Display',serif;font-size:14px;line-height:1.45}
+.heart-note-close{position:absolute;z-index:2;top:17%;right:19%;width:30px;height:30px;border:1px solid #e8c2ca;border-radius:50%;background:#fffafacc;color:#9c7280;font-size:21px;line-height:1;cursor:pointer}
+.heart-note-close:focus-visible{outline:2px solid #9c7280;outline-offset:2px}
+@keyframes heart-note-open{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.thread-heart,.thread-heart-badge,.thread-heart-icon,.thread-heart-tip,.thread-heart-pulse,.scroll-hint,.scroll-hint-arrow,.wish-cake,.heart-note{transition:none;animation:none}}
